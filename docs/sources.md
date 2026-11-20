@@ -522,7 +522,7 @@ Share of ballots counted within one week of Election Day — Los Angeles, San Fr
 
 **ID:** `2026-11-03`
 
-**Certified final:** 351,502
+**Certified final:** 352,939
 
 **Source:** SF Dept. of Elections certified results
 
@@ -530,14 +530,15 @@ Share of ballots counted within one week of Election Day — Los Angeles, San Fr
 
 | Date | Days after | Election night | Count | % of final | Source |
 |------|-----------:|:--------------:|------:|-----------:|--------|
-| 2026-11-03 | 0 | ✓ | 185,032 | 52.6% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-03T23:45:23 - https://www.sfelections.org/results/20261103/data/20261103_4/summary.xml (validated against certified totals) |
-| 2026-11-04 | 1 |  | 206,320 | 58.7% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-04T15:57:47 - https://www.sfelections.org/results/20261103/data/20261104/summary.xml (validated against certified totals) |
-| 2026-11-05 | 2 |  | 256,382 | 72.9% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-05T15:58:45 - https://www.sfelections.org/results/20261103/data/20261105/summary.xml (validated against certified totals) |
-| 2026-11-06 | 3 |  | 307,917 | 87.6% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-06T15:58:52 - https://www.sfelections.org/results/20261103/data/20261106/summary.xml (validated against certified totals) |
-| 2026-11-07 | 4 |  | 332,467 | 94.6% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-07T16:00:36 - https://www.sfelections.org/results/20261103/data/20261107/summary.xml (validated against certified totals) |
-| 2026-11-08 | 5 |  | 342,844 | 97.5% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-08T15:56:56 - https://www.sfelections.org/results/20261103/data/20261108/summary.xml (validated against certified totals) |
-| 2026-11-09 | 6 |  | 347,938 | 99.0% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-09T15:56:56 - https://www.sfelections.org/results/20261103/data/20261109/summary.xml (validated against certified totals) |
-| 2026-11-10 | 7 |  | 351,502 | 100.0% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-10T15:58:11 - https://www.sfelections.org/results/20261103/data/20261110/summary.xml (validated against certified totals) |
+| 2026-11-03 | 0 | ✓ | 185,032 | 52.4% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-03T23:45:23 - https://www.sfelections.org/results/20261103/data/20261103_4/summary.xml (validated against certified totals) |
+| 2026-11-04 | 1 |  | 206,320 | 58.5% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-04T15:57:47 - https://www.sfelections.org/results/20261103/data/20261104/summary.xml (validated against certified totals) |
+| 2026-11-05 | 2 |  | 256,382 | 72.6% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-05T15:58:45 - https://www.sfelections.org/results/20261103/data/20261105/summary.xml (validated against certified totals) |
+| 2026-11-06 | 3 |  | 307,917 | 87.2% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-06T15:58:52 - https://www.sfelections.org/results/20261103/data/20261106/summary.xml (validated against certified totals) |
+| 2026-11-07 | 4 |  | 332,467 | 94.2% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-07T16:00:36 - https://www.sfelections.org/results/20261103/data/20261107/summary.xml (validated against certified totals) |
+| 2026-11-08 | 5 |  | 342,844 | 97.1% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-08T15:56:56 - https://www.sfelections.org/results/20261103/data/20261108/summary.xml (validated against certified totals) |
+| 2026-11-09 | 6 |  | 347,938 | 98.6% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-09T15:56:56 - https://www.sfelections.org/results/20261103/data/20261109/summary.xml (validated against certified totals) |
+| 2026-11-10 | 7 |  | 351,502 | 99.6% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-10T15:58:11 - https://www.sfelections.org/results/20261103/data/20261110/summary.xml (validated against certified totals) |
+| 2026-11-17 | 14 |  | 352,939 | 100.0% | SF Dept. of Elections results release — per-release summary report, reported 2026-11-17T15:57:49 - https://www.sfelections.org/results/20261103/data/20261117/summary.xml (validated against certified totals) |
 
 ---
 

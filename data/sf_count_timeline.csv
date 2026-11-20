@@ -258,3 +258,4 @@ election_date,election_name,report_seq,snapshot,report_datetime,ballots_counted_
 2026-11-03,Consolidated General Election,9,20261108,2026-11-08T15:56:56,342844,304904,37940,535608,era_c_xml,header,https://www.sfelections.org/results/20261103/data/20261108/summary.xml
 2026-11-03,Consolidated General Election,10,20261109,2026-11-09T15:56:56,347938,306864,41074,535608,era_c_xml,header,https://www.sfelections.org/results/20261103/data/20261109/summary.xml
 2026-11-03,Consolidated General Election,11,20261110,2026-11-10T15:58:11,351502,308186,43316,535608,era_c_xml,header,https://www.sfelections.org/results/20261103/data/20261110/summary.xml
+2026-11-03,Consolidated General Election,12,20261117,2026-11-17T15:57:49,352939,309100,43839,535608,era_c_xml,header,https://www.sfelections.org/results/20261103/data/20261117/summary.xml
